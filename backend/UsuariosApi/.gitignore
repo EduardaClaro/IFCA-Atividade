@@ -1,0 +1,49 @@
+## .gitignore para projeto .NET (UsuariosApi)
+
+# Build outputs
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+# packages folder
+**/packages/
+*.nupkg
+project.lock.json
+project.assets.json
+
+# Publish output
+*.Publish.xml
+publish/
+
+# Rider/Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Database files
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# Local app settings / secrets
+appsettings.Development.json
+secrets.json
+
+# macOS
+.DS_Store
+
+# Misc
+*.dbmdl
+
